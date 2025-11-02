@@ -1,36 +1,103 @@
+Learning Journey S1
 Sprint 1
 
-Eerste kennis gemaakt met html en css. Html gaat vooral over de structuur van een site, en css meer over de opmaak en vorm waarin. geleerd hoe een site bestaat uit een body, met header en footer. Hoe alles als een soort piramide of stamboom achter elkaar gelinkt wordt en dan een structuur vormt. Ik moet nog heel erg alle elementen en begrippen leren, maar zie hoe er een logica in zit.
+Eerste weken
+* Ik heb kennisgemaakt met HTML en CSS.
+* HTML gaat over de structuur van een website (zoals de body, header en footer).
+* CSS zorgt voor de opmaak en vormgeving.
+* Ik begin de logica van de opbouw te begrijpen, maar moet nog veel begrippen leren.
 
-Woe 03/09
+03/09
+* Een breakdownschets helpt om al tijdens het tekenen te zien welke HTML je gaat gebruiken.
+* Gebruik verschillende kleuren voor HTML, CSS en JS.
+* In een document mag je maar één body hebben.
 
-    Wat is het nut van een breakdown schets? het van een breakdown schets, is dat je bij je schets al opschrijft wat je aan html gaat gebruiken. Je tekent je framework en dan daaroverheen met een andere kleur wat je aan html moet doen.
-    waar moet je op letten als je een breakdown schets maakt? Je moet erop letten dat je verschillende kleuren gebruikt voor html, css, js. En dat html vakken altijd vierkanten zijn.
-    hoeveel body's kun je hebben in je document? 1.
+08/09
+* Met mijn nieuwe groep hebben we een plan gemaakt voor onze squadpage.
+* We hebben een schets en taakverdeling gemaakt en zijn begonnen met bouwen.
+* Ik heb kennisgemaakt met Figma.
 
-Ma 08/09
+10/09
+* Ik heb geleerd wat een viewport is en hoe die verschilt per scherm.
+* Met media queries kun je je site aanpassen aan verschillende schermgroottes.
+* Ik heb geleerd hoe je met hover een naam laat verschijnen bij een afbeelding.
 
-    Ik heb vandaag met een nieuw groepje een plan gemaakt voor onze squadpage. Er is geanalyseert, en zijn begonnen met bouwen. Er is een schets en een taakverdeling, dus we kunnen nu aan de slag.
-        Ik heb een nieuw hva gebouw gezien. 2. geleert hoeveel -werk en eetplekken zijn op HVA. 3. Ik heb de eerste stappen in Figma geleert (tekstvakje maken en schrijven).
-    Ik vindt het onderdeel ontwerpen wat bij Figma ter sprake komt interessant. En hoe je een fork maakt met medestudenten.
-    Ik heb nog een vraag hoeveel tijd we over gaan hebben om onze squadpage verder uit te breiden, nadat we ons ontwerp af hebben.
+12/09
+* Ik gaf feedback op HTML en CSS.
+* Ik kreeg feedback.
+* Ik ga mijn fontkleur en icon-error verbeteren.
+* Ik wil meer handige bronnen opzoeken.
 
-woe 10/09
+15/09
+* Ik heb geleerd hoe kleur, contrast, witruimte en posities belangrijk zijn voor een goed ontwerp.
+* Ik heb gelezen over hiërarchie in ontwerp (belangrijkste informatie eerst).
+* Ik heb kennisgemaakt met Joshua Porter, een UX-designer.
 
-    ik heb geleerd dat je naar viewport moet kijken om te weten hoe groot een scherm is, en niet de pixels.
-    Ik heb geleerd dat je met media queries ervoor kan zorgen dat je site zich aanpast met verschillende maten schermen.
-    Ik heb geleerd hoe je over images hovert en dat er dan een naam verschijnt, in code.
+17/09
+* Ik heb geleerd hoe je een README maakt.
+* Hoe je oude stashes opruimt in GitHub.
+* En hoe je codes samenvoegt uit verschillende bestanden.
 
-vrij 12/09 -Ik heb feedback gegeven aan [Kayleigh's squadpage](https://github.com/Kayleighhhhh/our-tribe-squad-page/issues/7), over haar html en css. dat de UL's en Div's niet werken. -Ik heb feedback ontvangen van Kayleigh, Rowan en mijn teamgenoot. Ik ga mijn font family kleur fixen, en favo icon error. -Ik heb nog niet echt bronnen toegevoegd wel handige links. Ik ga in het random kanaal op teams even rondkijken naar verschillende bronnen.
+## Sprint 2
 
-ma 15/09
+22/09
+* Ik heb geleerd hoe je met een opdrachtgever communiceert.
+* Hoe je een briefing en debriefing doet.
+* En hoe je een repository verwijdert.
+* Mijn doelen voor deze sprint: beter communiceren en mijn website laten werken op alle schermformaten.
 
-    Je kunt met verschillende groottes werken, kleur/contrast en witruimte en posities werken. https://www.smashingmagazine.com/2015/02/design-principles-dominance-focal-points-hierarchy/
-        belangrijke informatie 2. belangrijke details 3. algemene informatie
-    Joshua porter is 'creator of the [What to Wear daily report](http://whattowear.io/) and publisher of [Bokardo.com](http://bokardo.com/)'. http://bokardo.com/principles-of-user-interface-design/
+24/09
+* Ik heb geleerd hoe je beter kunt schetsen:
+* Eerst tekst, dan het vak tekenen.
+* Op gevoel de grootte inschatten.
+* Schaduw toevoegen maakt een tekening levendiger.
 
-woe 17/09
+26/09
+* Van de code van anderen leerde ik hoe een goede HTML-structuur eruitziet.
+* Soms gebruik ik te veel classes of verkeerde elementen (bijv. article i.p.v. section).
+* Feedback die ik kreeg was duidelijk, met voorbeelden erbij.
+* Mentor tipte me om meer te leren over semantische elementen.
 
-    Ik heb geleerd om een Readme te maken.
-    Ik heb geleerd om oude stashes in github te verwerken en op te schonen.
-    Ik heb geleerd om onderdelen codes uit meerdere bestanden, te mergen tot 1.
+29/09
+* Flexbox is handig voor dingen naast elkaar zetten.
+* Grid gebruik je voor grotere layouts.
+* Elk element is standaard block of inline.
+* In mijn ontwerp gebruik ik grid, flow, flex, multi-column en positioned layouts.
+
+01/10
+Drie eigenschappen van leesbare tekst:
+* font-size 16px
+* line-height 1.4
+* niet te brede regels (max-width).
+Mobile First betekent dat je de site eerst ontwerpt voor kleine schermen.
+
+03/10
+* Ik zag dat er in CSS meerdere manieren zijn om hetzelfde te doen.
+
+06/10
+* Code conventies zijn afspraken over nette code, zoals witregels en inspringen.
+* Refactoren is je code overzichtelijker maken.
+* Comments en lijnen helpen om je code duidelijk te houden.
+
+08/10
+* Ik ga extra ontwerpen maken voor de manuele filter en filter.
+* Idee: een uitklapbare zoekfilter die meescrollt op de site.
+
+## Sprint 3
+
+13/10
+* Toegankelijkheid is belangrijk voor mensen met een beperking.
+* Ik moet nog een handmatige test doen en alles in de wiki bijhouden.
+* Moeilijke WCAG-richtlijnen: toetsenbordtoegang, koppenstructuur, kleurcontrast.
+
+27/10
+* Goede kleurcombinatie: zwart op wit.
+* Slechte combinatie: groen en rood.
+* Ik houd me aan WCAG level AA — dat is goed genoeg en geeft nog ontwerpvrijheid.
+
+29/10
+* In de volgende sprint review wil ik meer doorvragen.
+* Ik heb in mijn README screenshots en voorbeeldcode toegevoegd.
+Ik wil feedback over:
+* Positie van mijn filter locatie,
+* of de AI-chat uitklapbaar handig is,

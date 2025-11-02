@@ -1,0 +1,36 @@
+Sprint 1
+
+Eerste kennis gemaakt met html en css. Html gaat vooral over de structuur van een site, en css meer over de opmaak en vorm waarin. geleerd hoe een site bestaat uit een body, met header en footer. Hoe alles als een soort piramide of stamboom achter elkaar gelinkt wordt en dan een structuur vormt. Ik moet nog heel erg alle elementen en begrippen leren, maar zie hoe er een logica in zit.
+
+Woe 03/09
+
+    Wat is het nut van een breakdown schets? het van een breakdown schets, is dat je bij je schets al opschrijft wat je aan html gaat gebruiken. Je tekent je framework en dan daaroverheen met een andere kleur wat je aan html moet doen.
+    waar moet je op letten als je een breakdown schets maakt? Je moet erop letten dat je verschillende kleuren gebruikt voor html, css, js. En dat html vakken altijd vierkanten zijn.
+    hoeveel body's kun je hebben in je document? 1.
+
+Ma 08/09
+
+    Ik heb vandaag met een nieuw groepje een plan gemaakt voor onze squadpage. Er is geanalyseert, en zijn begonnen met bouwen. Er is een schets en een taakverdeling, dus we kunnen nu aan de slag.
+        Ik heb een nieuw hva gebouw gezien. 2. geleert hoeveel -werk en eetplekken zijn op HVA. 3. Ik heb de eerste stappen in Figma geleert (tekstvakje maken en schrijven).
+    Ik vindt het onderdeel ontwerpen wat bij Figma ter sprake komt interessant. En hoe je een fork maakt met medestudenten.
+    Ik heb nog een vraag hoeveel tijd we over gaan hebben om onze squadpage verder uit te breiden, nadat we ons ontwerp af hebben.
+
+woe 10/09
+
+    ik heb geleerd dat je naar viewport moet kijken om te weten hoe groot een scherm is, en niet de pixels.
+    Ik heb geleerd dat je met media queries ervoor kan zorgen dat je site zich aanpast met verschillende maten schermen.
+    Ik heb geleerd hoe je over images hovert en dat er dan een naam verschijnt, in code.
+
+vrij 12/09 -Ik heb feedback gegeven aan [Kayleigh's squadpage](https://github.com/Kayleighhhhh/our-tribe-squad-page/issues/7), over haar html en css. dat de UL's en Div's niet werken. -Ik heb feedback ontvangen van Kayleigh, Rowan en mijn teamgenoot. Ik ga mijn font family kleur fixen, en favo icon error. -Ik heb nog niet echt bronnen toegevoegd wel handige links. Ik ga in het random kanaal op teams even rondkijken naar verschillende bronnen.
+
+ma 15/09
+
+    Je kunt met verschillende groottes werken, kleur/contrast en witruimte en posities werken. https://www.smashingmagazine.com/2015/02/design-principles-dominance-focal-points-hierarchy/
+        belangrijke informatie 2. belangrijke details 3. algemene informatie
+    Joshua porter is 'creator of the [What to Wear daily report](http://whattowear.io/) and publisher of [Bokardo.com](http://bokardo.com/)'. http://bokardo.com/principles-of-user-interface-design/
+
+woe 17/09
+
+    Ik heb geleerd om een Readme te maken.
+    Ik heb geleerd om oude stashes in github te verwerken en op te schonen.
+    Ik heb geleerd om onderdelen codes uit meerdere bestanden, te mergen tot 1.

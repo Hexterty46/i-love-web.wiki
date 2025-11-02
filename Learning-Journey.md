@@ -1,5 +1,5 @@
 Learning Journey S1
-Sprint 1
+## Sprint 1
 
 Eerste weken
 * Ik heb kennisgemaakt met HTML en CSS.

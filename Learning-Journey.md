@@ -101,3 +101,11 @@ Mobile First betekent dat je de site eerst ontwerpt voor kleine schermen.
 Ik wil feedback over:
 * Positie van mijn filter locatie,
 * of de AI-chat uitklapbaar handig is,
+
+10/11
+3 dingen die ik vandaag heb geleerd
+* Een huisstijl moet consistent worden doorgevoerd voor de opdrachtgever. Hoe je een interface inventory maakt. Hoe je componenten moet toevoegen aan de sitemap.
+
+https://studiodumbar.com/
+https://zeroheight.com/726f8c765/p/227af1-decathlon-design-system
+

@@ -109,3 +109,13 @@ Ik wil feedback over:
 https://studiodumbar.com/
 https://zeroheight.com/726f8c765/p/227af1-decathlon-design-system
 
+12/11
+Schrijf 3 dingen die je vandaag hebt geleerd over CSS:
+* Gezamelijk een stylesheet  maken
+* Het linken van de geamelijke stylesheet
+* golbal en genest style codes voor meer duidelijkheid
+
+https://www.smashingmagazine.com/
+https://css-tricks.com/
+
+Ik wil met de root: mezelf verbeteren de komende tijd

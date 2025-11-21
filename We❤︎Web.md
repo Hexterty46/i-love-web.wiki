@@ -20,3 +20,27 @@ Vasilis heeft gesproken over de toegangkelijkheid van een website.
 * Belang laten zien waarom een website altijd toegangkelijk moet zijn.
 * Heeft een voorbeeld laten zien met een website zonder css maar die wel te navigeren was voor een screen reader
 * Heef tverschillende soorten inclusive design laten zien
+
+## Trystian Offerman
+* afgestudeert in 2014 van cmd
+* Staff Engineer in Decathlon
+* Heef hiervoor bij bol.com gewerkt
+* E-commerce websites voor de 16 grootste landen in europa
+* Vooral gericht op data en E-commerce
+* Upper funnel (navigatie team), (product page: Dit is nooit klaar en moet altijd goed aanpasbaar zijn met de tijd mee) (Product api) (Inspire Price and Promo) (CMS team) (Recommendations) (Catalog) (Search and ranking) (SEO) en meer....
+* Lower funnel
+* Ze gebruiken: The stack (FE), NEXT.js: (is een React framework voor het bouwen van full-stack web applicaties. Het combineert server-side rendering).
+* Al het code staat in 1 grote repository system.
+* Vitamin Play: Decathlon design systeem
+* Experience to move people through the wonder of sports (slogan)
+* Foundation:
+   - colors
+   -typography
+   -spacing (ook responsive grid)
+* Foundations worden omgezet in design tokens
+* Design tokens komen ook in de figma terug
+* Design en engeneering spreken dezelfde taal eigenlijk op deze manier
+* Waarom een disign systeem: consistensie voor alle kanalen, efficientie snel pagina opzetten met vaste componenten, verbeterde samenwerking tussen de engineers en de development, Kwaliteit, toegangkelijkheid, onboarding en training.
+Support deze frameworks: React, Sveltekit en Vue (not recommended)
+* Zorg dat ze composable zijn.
+Zorg dat je components: Composable, Flexible, Accessible, Themed, goed gedocumenteerd, Consistent, Stable and predictable zijn.

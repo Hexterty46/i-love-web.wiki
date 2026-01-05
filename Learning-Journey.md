@@ -119,3 +119,17 @@ https://www.smashingmagazine.com/
 https://css-tricks.com/
 
 Ik wil met de root: mezelf verbeteren de komende tijd
+
+## Sprint 4
+
+## Sprint 5 
+
+## Sprint 6
+
+5/1/26
+Goed voornemens voor dit jaar:
+* Meer op tijd komen
+* Meer uren maken
+
+Hoe kunnen we elkaar helpen:
+* Meer tussendoor vragen en feedback aan elkaar geven. Stimuleren om nieuwe technieken te leren en te gebruiken op je pagina's.

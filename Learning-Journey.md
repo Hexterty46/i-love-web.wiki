@@ -217,3 +217,36 @@ Goed voornemens voor dit jaar:
 
 Hoe kunnen we elkaar helpen:
 * Meer tussendoor vragen en feedback aan elkaar geven. Stimuleren om nieuwe technieken te leren en te gebruiken op je pagina's.
+
+9/1
+
+* heb je je projectboard al bijgewerkt?
+  * Ja dat heb ik gedaan
+* Heb je door de Code/Design Review Huisstijl bij een andere groep verbeterpunten gevonden voor jouw eigen stylesheet.css?
+  * Nee niet perse, alleen dat ik het beste een apart bestand ervoor kan maken.
+* Weke CSS tip uit de video over 'better responsive webdesign' ga je toepassen in je project? 
+  * relative font-size, relative img, (d)vh height en inert op hamburger menu.
+
+14/1
+
+* 3 nieuwe CSS properties:
+  1. [view-transition-name](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/view-transition-name) De hele viewtransition API is nieuw voor mij.
+  2. matrix is om [2D transformatie](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/transform-function/matrix)
+  3. :active wanneer iets [geselecteerd](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:active) is
+* 2 Disney animaties die ik nog niet helemaal begrijp: staging en Exaggeration
+
+16/1
+
+* Wat ging bij deze usertest beter? 
+  * Het helemaal stil blijven tijdens de test ging beter.
+* 3 verbeterpunten uit usertest: 1. linkjes grotere font-size 2. color-contrast fixen 3. labels groter maken
+* Ik loop op schema.
+
+19/1
+
+* Met welke codeconventies heb je nog moeite? 
+  * Met naamgeving. Ik ben nog niet super consistent ermee. Ik moet 1 manier kiezen en niet afwijken.
+* Welke code vond je prettig lezen? 
+  * geneste code vindt ik fijn lezen.
+* Hoeveel tijd zou je moeten inplannen tijdens een sprint voor het refactoren van je code? 
+  * Ik denk een uur of 3, maar verdeeld over verschillende momenten zodat je steeds opnieuw feedback hebt en verbeterd.

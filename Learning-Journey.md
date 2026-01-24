@@ -198,7 +198,7 @@ Ik wil met de root: mezelf verbeteren de komende tijd
 * Hoe ging het testen met een testpersoon? 
   * Ging denk ik wel goed, ook om mijn mond te houden. Wel vond ik het lastig want een paar mensen dachten dat Milledoni is om een cadeau op te zoeken, ipv suggestie voor een cadeau te krijgen.
   * Bij de user test ging het goed dat de testpersonen meteen wisten waar ze de interactie moesten zoeken. Volgende keer kan ik in mijn notities beter   alles noteren dan alleen de tips en tops. Alle bewegingen.
-  * Tweede usertest ging ook goed, alleen is de close btn kapot gegaan, dus dat moet gefixt worden.
+  * Tweede usertest ging ook goed.
 
 15/12
 

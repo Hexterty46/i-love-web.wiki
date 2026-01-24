@@ -44,3 +44,5 @@ Vasilis heeft gesproken over de toegangkelijkheid van een website.
 Support deze frameworks: React, Sveltekit en Vue (not recommended)
 * Zorg dat ze composable zijn.
 Zorg dat je components: Composable, Flexible, Accessible, Themed, goed gedocumenteerd, Consistent, Stable and predictable zijn.
+
+## Marcel Fleuren

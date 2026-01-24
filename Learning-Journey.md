@@ -122,7 +122,91 @@ Ik wil met de root: mezelf verbeteren de komende tijd
 
 ## Sprint 4
 
-## Sprint 5 
+10/11
+
+* 3 dingen die ik vandaag heb geleerd: Dat een huisstijl, volledig consistent doorgevoerd wordt in het bedrijf. Hoe je een interface inventory maakt. Om componenten aan een sitemap toe te voegen voor meer diepgang en overzicht.
+* https://studiodumbar.com/work/transavia - https://zeroheight.com/726f8c765/p/85c5a1-colors/b/02439b
+
+12/11
+
+* 3 dingen die ik vandaag heb geleerd: Een gezamelijke sheet in mijn eigen project laden. Dat <style> het dominants is. Dat het belangrijk is om custom properties beschrijvend te maken en niet bijvoorbeeld gewoon de kleur zeggen.
+* https://css-tricks.com/a-complete-guide-to-custom-properties/ , https://css-tricks.com/css-cascade-layers/
+* In deze nieuwe CSS feature ga ik mij meer verdiepen: @layers
+
+14/11
+
+* Ik heb feedback gegeven over foute classnames, custom properties namen.
+* Ik ga de sans-serif achter de originele font als backup.
+* ik ga deze issues voor volgende maandag verbeteren.
+
+17/11
+
+* basisregels voor goede leesbare teksten: font-size: 16px;, line-height: 1.4;, regel max 12 woorden
+* font stack = dat je meerder (fallback)fonts hebt zodat je voor verschillende browsers een font heb.
+* font-family: serif, sans-serif, monospace, Arial, helvetica
+* @font-face = om in je css een gedownloadde font toe te voegen.
+* hyphens = specificeert hoe woorden moeten worden afgebroken wanneer tekst over meerdere regels loopt.
+* Absolute length units = cm, px etc. Font-relative units= em, rem etc. viewport relative units = vw
+* Ik ga het onderdeel "hoe lezen we" toepassen door de basisregels goed toe te passen
+
+19/11
+
+* Voeg de DoD "Je hebt een formulier met verschillende formulier elementen ontworpen en gemaakt" toe aan Portflow. in de code te vinden.
+
+21/11
+
+* maak je genoeg gebruik van de gezmelijke stylesheet? 
+ * nog niet volledig want mis nog checkbox en textinput, maar heb wel al email en search input + article geimplementeerd.
+* Door in mijn document de border van de email input uit te zetten, maar die staat wel erop vanuit de gedeelde styleguide.
+* --font-size-title, --primary-background-color
+
+26/11
+
+* Wat is je code vraag? 
+* Hoe zorg ik ervoor dat wanneer ik begin te typen in een input, er een chat (img/svg) open klapt?
+* popover in CSS, of met JS
+
+## Sprint 5
+
+01/12
+
+* Waarom is feedforward belangrijk?
+  * Feedforward laat de gebruiker vooraf weten wat er gaat gebeuren bij een actie.
+* Welke css gebruik je om een item van buiten het scherm in het scherm laat sliden?
+   * Dat doe je meestal met keyframes + animation.
+* Hoe schrijf je een User Story?
+  * Een User Story beschrijft wat een gebruiker wil en waarom.
+
+* Welke JavaScript begrippen uit de vragenlijst ken je nog niet, en ga je via de JS-Fundamentals deeltaak oefenen?
+  * classlist micro-interacties, callback functie, document object model.
+
+03/12
+
+* Ik heb op mijn website nu met javaScript gemaakt dat er een article uitklapt wanneer ik op een button klik.
+* Ik ben bezig met stap 4. basic functions 2.
+
+10/12
+
+* Ik wist het [3 stappenplan](https://github.com/fdnd-task/fix-the-flow-interactive-website/blob/main/docs/programming-user-interaction.md) van JS niet.
+* Ik ga nog toevoegen dat ik de chat kan openen met enter knop.
+* mijn favoriete browser is Duckduckgo want dan kan ik zonder ads op bijna alle websites browsen, ook worden de cookie selecties voor je automatisch gedaan.
+* Waarom denk je dat het goed is voor eindgebruikers dat er meerdere browsers bestaan? 
+  * Zodat er concurrentie is, en de browser steeds fijner worden.
+
+12/12
+
+* Hoe ging het testen met een testpersoon? 
+  * Ging denk ik wel goed, ook om mijn mond te houden. Wel vond ik het lastig want een paar mensen dachten dat Milledoni is om een cadeau op te zoeken, ipv suggestie voor een cadeau te krijgen.
+  * Bij de user test ging het goed dat de testpersonen meteen wisten waar ze de interactie moesten zoeken. Volgende keer kan ik in mijn notities beter   alles noteren dan alleen de tips en tops. Alle bewegingen.
+  * Tweede usertest ging ook goed, alleen is de close btn kapot gegaan, dus dat moet gefixt worden.
+
+15/12
+
+* 3 studievragen over navigeren en label. 
+1. Leg uit wat het verschil is tussen feedback en feedforward binnen webnavigatie. Geef van beide twee concrete voorbeelden van elementen op een website.
+2. Op een website wordt een hamburger-icoon zonder label gebruikt voor het menu. Gebruikers klikken hier nauwelijks op en raken in de war. Noem twee verbeteringen die je kunt toepassen om de navigatie duidelijker te maken.
+3. Je ziet op een website de volgende knoppen naast elkaar staan: OK, Versturen, Bevestigen. Leg uit waarom dit geen goede labels zijn volgens de principes van goede labels.
+Ik heb geleerd dat ik meer label moet gebruiken voor icoontjes voor screenreaders.
 
 ## Sprint 6
 

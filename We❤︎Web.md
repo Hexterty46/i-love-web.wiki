@@ -46,3 +46,10 @@ Support deze frameworks: React, Sveltekit en Vue (not recommended)
 Zorg dat je components: Composable, Flexible, Accessible, Themed, goed gedocumenteerd, Consistent, Stable and predictable zijn.
 
 ## Marcel Fleuren
+* hij is een fractional cto dus hij helpt mensen met bedenken hoe je de eerste stappen zet als je een app hebt bedacht.
+* Praat graag met andere devs
+* glowlybits is non profit zelf gemaakt bedrijf.
+* wat doet hij: typescript, html, css, express en andere web talen.
+* Woont in Rotterdam
+* 010 coding collective is een ai startup.
+* gebruik een North star dus een doel waar je naar toe gaan werken hou bij waar je bij moet sturen.

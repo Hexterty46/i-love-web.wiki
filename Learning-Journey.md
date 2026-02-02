@@ -250,3 +250,15 @@ Hoe kunnen we elkaar helpen:
   * geneste code vindt ik fijn lezen.
 * Hoeveel tijd zou je moeten inplannen tijdens een sprint voor het refactoren van je code? 
   * Ik denk een uur of 3, maar verdeeld over verschillende momenten zodat je steeds opnieuw feedback hebt en verbeterd.
+
+## Sprint 7
+
+2/2
+
+* Met slashes en directories van de bestanden
+* Wanneer je wijzigingen hebt in je liquid bestand
+* CTRL + R en dan npm start typen
+* Ja
+* CTRL + `
+* Open source packages die mensen hebben gemaakt
+* person.name

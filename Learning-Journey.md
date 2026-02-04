@@ -262,3 +262,7 @@ Hoe kunnen we elkaar helpen:
 * CTRL + `
 * Open source packages die mensen hebben gemaakt
 * person.name
+
+4/2
+
+* Ik zou liquid beschrijven als een template om display content te laten zien

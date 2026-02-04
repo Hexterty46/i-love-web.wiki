@@ -265,4 +265,13 @@ Hoe kunnen we elkaar helpen:
 
 4/2
 
-* Ik zou liquid beschrijven als een template om display content te laten zien
+
+* Hoe zou je liquid beschrijven? Aanpasbare template
+* Wat kun je met liquid filters doen? variabelen en objecten aanpassen.
+* Kun je liquid code in de browser zien als je de HTML broncode bekijkt? Ja
+* Waar wordt Liquid code uitgevoerd? in de server
+* Waar wordt HTML uitgevoerd? in de browser
+* Wat is een route? Een stukje achter de URL.
+* Wat hebben routes met bestandsname te maken? Route moet gelinkt worden aan een nieuw bestand. Maar je moet wel de goede bestandsnaam invoeren ofc.
+* Kun je in je browser zien welke bestandsnamen je voor views hebt gebruikt? kon dat vorig semester wel? ja en ja
+* Wat doet JSON.parse()? custom property string overschrijven met een object

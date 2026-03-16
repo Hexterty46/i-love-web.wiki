@@ -275,3 +275,12 @@ Hoe kunnen we elkaar helpen:
 * Wat hebben routes met bestandsname te maken? Route moet gelinkt worden aan een nieuw bestand. Maar je moet wel de goede bestandsnaam invoeren ofc.
 * Kun je in je browser zien welke bestandsnamen je voor views hebt gebruikt? kon dat vorig semester wel? ja en ja
 * Wat doet JSON.parse()? custom property string overschrijven met een object
+
+## Sprint 8
+
+## Sprint 9
+
+16/03
+* 30min
+* 60min
+* 2dagen

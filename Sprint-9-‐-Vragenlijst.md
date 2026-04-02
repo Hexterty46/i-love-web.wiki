@@ -1,7 +1,7 @@
-0pnt = 🫣 | Ik ben hier nog niet aan toe gekomen
-1pnt = 😅 | Ik heb hiermee geëxperimenteerd, maar ik weet nog niet goed wat dit is
-2pnt = 🤓 | Ik begrijp dit, maar ik kan het nog niet (helemaal) zelfstandig toepassen
-3pnt = 🥞 | I got this
+* 0pnt = 🫣 | Ik ben hier nog niet aan toe gekomen
+* 1pnt = 😅 | Ik heb hiermee geëxperimenteerd, maar ik weet nog niet goed wat dit is
+* 2pnt = 🤓 | Ik begrijp dit, maar ik kan het nog niet (helemaal) zelfstandig toepassen
+* 3pnt = 🥞 | I got this
 
 
 1. Ik kan uitleggen wat NodeJS, Express en Liquid zijn, hoe die samenwerken, en hoe ik daarmee lokaal een server kan maken 🥞

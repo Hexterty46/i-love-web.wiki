@@ -265,7 +265,6 @@ Hoe kunnen we elkaar helpen:
 
 4/2
 
-
 * Hoe zou je liquid beschrijven? Aanpasbare template
 * Wat kun je met liquid filters doen? variabelen en objecten aanpassen.
 * Kun je liquid code in de browser zien als je de HTML broncode bekijkt? Ja
@@ -276,11 +275,110 @@ Hoe kunnen we elkaar helpen:
 * Kun je in je browser zien welke bestandsnamen je voor views hebt gebruikt? kon dat vorig semester wel? ja en ja
 * Wat doet JSON.parse()? custom property string overschrijven met een object
 
+06/02
+
+* Bevindingen uit code van andere tijden sprint review: Angel gebruikt [grid-area](https://github.com/Angelaaliyah12/connect-your-tribe-profile-card/blob/c43d03e05670f81b5d7fd5fd1cc09993e24217a0/public/profile.css#L15) om dingen te positioneren in een grid. Dit is nog wel handig om [goed te leren](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/grid-area). Bij Kate zag ik [position-anchor en position-area](https://github.com/Kitkatisvibing/connect-your-tribe-profile-card/blob/b2cf2edd6e212d2c42d1b1a3bfe62d8bd0f7df99/public/styles/style.css#L183-L184), [deze](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/position-area) [twee](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/position-anchor) heb ik nog niet eerder gezien. Leuk om in te verdiepen.
+
+09/02
+
+* Belangrijke bronnen van vandaag: [Filters rules](https://directus.io/docs/guides/connect/filter-rules), [query parameters](https://directus.io/docs/guides/connect/query-parameters#filter).
+
+11/02
+
+* Wat is query parameter? filter, sort, search, field.
+* Op wat voor soort data kun je for loops gebruiken? Iterabele data.
+* Welke liquid tags ken je inmiddels? {% if... %}{% else... %}
+* welke liquid filters heb je al gebruikt? _nnull, _starts_with, _contains...
+* Wat versta je onder URL design, en nette URL's? consistentie en duidelijkheid.
+* Wat vind je lelijke URl's? Lange URL's in verschillende talen.
+
+13/02
+
+* Wat heb je geleerd tijdens deze code review? Ik weet wat goede URL design is, maar ik heb het niet goed toegepast
+* Hoe is het om volgende week opnieuw te beginnen met een gezamelijke squadpage? Moeizaam
+* Wat wil je graag meenemen uit jouw huidige squadpage? Grid layout
+
+16/02
+
+* Leg je tekening over HTTP en hoe de browser in jouw project met Directus communiceert uit. - HTTP fetch data uit mijn HTML, die data wordt via de server opgehaald uit Directus. Directus geeft dan via de server een antwoord terug aan de HTML, die gefetched wordt met HTTP.
+* Vergelijk met Julie Evans - Is ongeveer hetzelfde process, behalve dat wij het uit Directus database halen via de server.
+* Voorbeeld [GET](https://github.com/Hexterty46/connect-your-tribe-squad-page/blob/14ce088c7c7e5147034da4a4cc61c0012e60a25c/server.js#L93-L102). Ik vertel de server hier welke data ik wil ophalen. Dat word dan toegewezen naar de liquid bestand.
+* Voorbeeld [POST](https://github.com/WebTins/connect-your-tribe-team-squad-page/blob/6c76ac5da235cba705a09ee970a21474621ae523/server.js#L103-L128). Ik stuur een post request naar de database en geef het mee als JSON string
+
 ## Sprint 8
+
+04/03
+
+* uitleg termen
+1. Object - bevat informatie
+2. array - lijst van objecten en dingen
+3. key - data componenten met date erin.
+4. value - waarde van de key
+5. string - tekst
+6. number - gewoon een nummer
+7. boolean - een true of false
+8. null - er is geen waarde ingevuld
+
+* Een "object" is de data, daarin zit een "array" met "objects", dan is bijvoorbeeld de "key" id dan de "value"
+
+* Uitleg abstracte begrippen:
+
+1. nested - hoe de json in elkaar zit
+2. schema - de structuur die bepalen hoe een JSON-object eruit moet zien
+3. parse - het vertalen van code
+4. serialize - het omzetten van data naar een formaat zoals JSON. Bijv object  in code
+5. encode - naar JSON data omzetten
+6. decode - van JSON data ometten
+7. payload - de data die je verstuurd naar de server
+8. API - een interface waarmee verschillende programma's met elkaar kunnen communiceren.
+9. request - een aanvraag die je naar een server stuurt om data op te halen
+10. response - het antwoord van de server op jouw request.
+
+09/03
+
+* Waar leg ik de grens qua nette URLs? consistentie hackable
+* Wat heeft het driestappenplan te maken met server-side rendering en callbacks? Als je in Express een route hebt aangemaakt voor een bepaald request, zal NodeJS de bijbehorende (callback) functie uitvoeren. Binnen zo'n functie kun je alles doen wat je maar kunt bedenken.
+* Welke van de 3 manieren van routes aanmaken heb je al gebruikt? strings paths en route parameters.
+* Wat zou je in jouw project nog anders dan HTML als response kunnen sturen? het huidige path
+* Wat moet een goede 404 pagina volgens jou bevatten? Een duidelijk bericht van de error.
+* Welke bron ga je raadplegen om meer over regular expressions te leren? [REGULAR EXPRESSIONS](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions)
+
+11/03
+
+* Directus filters
+1. https://fdnd.directus.app/items/person/?sort=name
+2. https://fdnd.directus.app/items/person/?filter[name][_starts_with]=D
+4. https://fdnd.directus.app/items/person/?filter[name][_starts_with]=D,K
+5. https://fdnd.directus.app/items/person/?filter[name][birthdate]=2002
+6. https://fdnd.directus.app/items/person/?filter[fav_tag]
+
+* Liquid filters Truncate - zorgt voor maximaal aantal charactars, daarna worden het 3 puntjes upcase - zorgt voor hoofdletters date - pas de weergave van je datum aan reverse - past de volgorde van items in een array aan at_least - geeft een minimum aan een getal 
+
+checkout:
+* Ik gebruik hier de [Array notatie](https://github.com/Hexterty46/server-side-rendering-server-side-website/blob/18a1af142de5949dc1468432c61b2b0c37ad9466/server.js#L82-L97) om data uit de Directus te halen
+* Ik heb bijna alle experimenten gedaan
+* Van de 51 filters heb ik er 2 gebruikt
 
 ## Sprint 9
 
 16/03
-* 30min
-* 60min
-* 2dagen
+* Hoe lang deed je vandaag een low-fi idee schets van de POST interactie - 30min
+* Hoe lang deed je over de Wireflow met breakdown van de interactie? - 60min
+* Hoe lang die je over het bouwen van de functionaliteit in HTML en server-side rendering van de interactie? - 2dagen
+
+23/03
+
+* Welke enhancement strategien zijn er en welke heb je al? De cascade, media queries in CSS, Feature detection in JS, gebruik binnen HTML zelf progressive enhancement, Pollyfills. Zelf heb ik binnen HTML progressive enhancement code gebruikt. Mijn menu kan geopend en gesloten worden zonder genruik te maken van javacsacript.
+* Welke UI component ga je komende woensdag bespreken? En welke volgende week woensdag? @container, nesting.
+* Onderzoek uit je project drie CSS technieken waar je over twijfelt met CanIUse:
+1. Interactivity
+2. Nesting
+3. prefers-reduced-transparency media query
+
+25/03
+
+* Wanneer ga je het volgende UI component maken? Een van deze dagen
+
+30/03
+* Welke User preference media features ga jij toepassen in jouw project? Ik ga 'prefers-reduced-motion' gebruiken en wil ook gaan kijken naar een dark mode voor mijn website
+* Welke UI component van de deeltaak ga je woensdag bespreken? de switch.

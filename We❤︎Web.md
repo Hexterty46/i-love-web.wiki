@@ -53,3 +53,14 @@ Zorg dat je components: Composable, Flexible, Accessible, Themed, goed gedocumen
 * Woont in Rotterdam
 * 010 coding collective is een ai startup.
 * gebruik een North star dus een doel waar je naar toe gaan werken hou bij waar je bij moet sturen.
+
+## Susan Lau
+* Ipv van Liquid, werkt ze met Twig. Maakt een loop voor data.
+* Test altijd op je host
+* Maak je ideeen zo dicht mogelijk bij het design dat je heb ontworpen
+
+## Bram Duvigneau
+* Een LLM is getrained op wat er al was, jij bent getrained op wat jij hebt meegemaakt.
+* Heeft USP in de markt
+* Een AI hond kan hetzelfde doen, als een echte hond. Alleen kan de AI hond nog niet weten waar je wel of nog niet bent geweest.
+* Heeft gesproken over Waymo toegangkelijkheid

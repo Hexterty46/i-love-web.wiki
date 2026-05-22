@@ -64,3 +64,7 @@ Zorg dat je components: Composable, Flexible, Accessible, Themed, goed gedocumen
 * Heeft USP in de markt
 * Een AI hond kan hetzelfde doen, als een echte hond. Alleen kan de AI hond nog niet weten waar je wel of nog niet bent geweest.
 * Heeft gesproken over Waymo toegangkelijkheid
+
+## Joes Koppers
+* Interaction designer, Creative technologist, Javascript developer
+* 

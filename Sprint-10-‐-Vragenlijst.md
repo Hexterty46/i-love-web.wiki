@@ -27,3 +27,6 @@ Vragenlijst blok 4
 23. Ik kan een UI leuker en prettiger maken, zonder de core functionaliteit uit het oog te verliezen 🤓
 24. Ik kan scroll-driven animations inzetten om de UI beter te maken 😅
 25. Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS 😅
+
+
+Totaal: 52 punten

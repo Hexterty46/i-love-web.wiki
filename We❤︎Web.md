@@ -67,4 +67,9 @@ Zorg dat je components: Composable, Flexible, Accessible, Themed, goed gedocumen
 
 ## Joes Koppers
 * Interaction designer, Creative technologist, Javascript developer
-* 
+
+## Ischa Gast
+* Rule number 1: Don't use aria. Het overschrijft de link
+* Motorisch, auditief, cognitief, vermoeidheid, ouderdom
+* Html zelf is al toegangkelijk als je het goed gebruikt
+* Sommige kleuren op websites zijn niet goed leesbaar.

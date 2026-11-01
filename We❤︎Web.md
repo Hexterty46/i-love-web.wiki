@@ -73,3 +73,14 @@ Zorg dat je components: Composable, Flexible, Accessible, Themed, goed gedocumen
 * Motorisch, auditief, cognitief, vermoeidheid, ouderdom
 * Html zelf is al toegangkelijk als je het goed gebruikt
 * Sommige kleuren op websites zijn niet goed leesbaar.
+* Iemand uitnodigen om te testen bij toegankelijkheid bv slechtziende voor website of rolstoel gebruiker bij ramp
+
+### Audit van Accessiblity course waarbij van 4 website 148 problemen hadden.
+* Ontwerp de focus, net als hover
+* Check het palet, niet elk scherm
+* Oranje knop met witte teskt = bad color contrast
+* Onnodige alt tekst
+* Geen alt tekst bij belangrijke imgs
+* Knop zegt niet wat het doet
+* Tekst in een andere taal; schijf het in de taal van de pagina
+* Menu opent bij hover, maar gaat niet dicht

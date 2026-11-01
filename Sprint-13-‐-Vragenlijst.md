@@ -1,4 +1,4 @@
-1.Ik begrijp JavaScript-fundamenten (variabelen, functies, arrays, objecten, loops).
+1. Ik begrijp JavaScript-fundamenten (variabelen, functies, arrays, objecten, loops).
 2. Ik begrijp gevorderde JavaScript-concepten (destructuring, promises, callbacks, closures).
 3. Ik weet wat TypeScript toevoegt aan JavaScript en kan basale type-annotaties lezen.
 4. Ik kan mijn eigen code debuggen in de context van SvelteKit.

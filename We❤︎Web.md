@@ -83,4 +83,11 @@ Zorg dat je components: Composable, Flexible, Accessible, Themed, goed gedocumen
 * Geen alt tekst bij belangrijke imgs
 * Knop zegt niet wat het doet
 * Tekst in een andere taal; schijf het in de taal van de pagina
-* Menu opent bij hover, maar gaat niet dicht
+* Menu opent bij hover, maar sluit niet
+
+## Jeffrey Bouva
+* 2011 gestart bij CMD
+* Eerst begonnen met code schrijven, code reviewen van team, code laten schrijven door AI
+* "Wij bouwen alles met AI, dus we kunnen nu wel achteroverleunen"
+* Gebruikt een apparaat om de gesprekken op te nemen met klanten. AI maakt hiervan automatisch notities van de wensen van de klant
+* Wat heeft de klant aan AI: 1. Het is sneller klaar 2. Alles wordt nagekeken 3. Afspraken raken niet kwijt
